@@ -1,0 +1,68 @@
+@use '@/styles/variables.scss' as *;
+
+.container {
+  display: flex;
+  align-items: center;
+}
+
+.stars {
+  display: flex;
+  align-items: center;
+}
+
+.star {
+  color: $color-border;
+  line-height: 1;
+}
+
+.full {
+  color: $color-warning;
+}
+
+.half {
+  color: $color-warning;
+  opacity: 0.6;
+}
+
+.empty {
+  color: $color-border;
+}
+
+.small {
+  font-size: 24rpx;
+}
+
+.medium {
+  font-size: 32rpx;
+}
+
+.large {
+  font-size: 48rpx;
+}
+
+.interactive {
+  cursor: pointer;
+  transition: transform $transition-fast;
+
+  &:active {
+    transform: scale(1.2);
+  }
+}
+
+.value {
+  margin-left: $spacing-sm;
+  color: $color-text-secondary;
+  font-weight: $font-weight-medium;
+}
+
+.value.small {
+  font-size: $font-size-xs;
+}
+
+.value.medium {
+  font-size: $font-size-sm;
+}
+
+.value.large {
+  font-size: $font-size-md;
+}

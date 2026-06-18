@@ -1,0 +1,72 @@
+@use '@/styles/variables.scss' as *;
+
+.item {
+  display: flex;
+  padding-bottom: $spacing-lg;
+}
+
+.last {
+  padding-bottom: 0;
+}
+
+.left {
+  width: 64rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.dot {
+  width: 48rpx;
+  height: 48rpx;
+  border-radius: $radius-round;
+  background: $color-primary-bg;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.icon {
+  font-size: 24rpx;
+}
+
+.line {
+  flex: 1;
+  width: 2rpx;
+  background: $color-border;
+  margin-top: $spacing-xs;
+}
+
+.right {
+  flex: 1;
+  padding-left: $spacing-sm;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  margin-bottom: $spacing-xs;
+}
+
+.time {
+  font-size: $font-size-sm;
+  color: $color-primary;
+  font-weight: $font-weight-medium;
+  margin-right: $spacing-md;
+  flex-shrink: 0;
+}
+
+.title {
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  @include text-ellipsis;
+}
+
+.description {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  line-height: $line-height-normal;
+}

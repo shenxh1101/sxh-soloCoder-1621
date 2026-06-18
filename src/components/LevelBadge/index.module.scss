@@ -1,0 +1,54 @@
+@use '@/styles/variables.scss' as *;
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: $radius-sm;
+  font-weight: $font-weight-medium;
+  white-space: nowrap;
+}
+
+.small {
+  padding: 2rpx 12rpx;
+  font-size: 20rpx;
+}
+
+.medium {
+  padding: 4rpx 16rpx;
+  font-size: $font-size-xs;
+}
+
+.large {
+  padding: 8rpx 24rpx;
+  font-size: $font-size-sm;
+}
+
+.text {
+  font-weight: $font-weight-semibold;
+}
+
+.bronze {
+  background: linear-gradient(135deg, #CD7F32 0%, #A0522D 100%);
+  color: #fff;
+}
+
+.silver {
+  background: linear-gradient(135deg, #C0C0C0 0%, #A9A9A9 100%);
+  color: #fff;
+}
+
+.gold {
+  background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+  color: #8B4513;
+}
+
+.platinum {
+  background: linear-gradient(135deg, #E5E4E2 0%, #BCC6CC 100%);
+  color: #2F4F4F;
+}
+
+.diamond {
+  background: linear-gradient(135deg, #B9F2FF 0%, #00CED1 100%);
+  color: #006666;
+}

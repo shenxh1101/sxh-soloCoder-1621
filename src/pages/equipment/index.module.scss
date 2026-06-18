@@ -1,0 +1,160 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  background: $color-bg-gradient;
+  padding-bottom: 120rpx;
+}
+
+.progressCard {
+  margin: $spacing-lg $page-padding;
+  padding: $spacing-xl;
+  background: linear-gradient(135deg, $color-primary-light 0%, $color-primary 100%);
+  border-radius: $radius-xl;
+  color: #fff;
+  box-shadow: 0 8rpx 24rpx rgba(46, 125, 50, 0.3);
+}
+
+.progressHeader {
+  display: flex;
+  align-items: baseline;
+  margin-bottom: $spacing-md;
+}
+
+.progressPercent {
+  font-size: 72rpx;
+  font-weight: $font-weight-bold;
+  line-height: 1;
+}
+
+.progressLabel {
+  font-size: $font-size-md;
+  opacity: 0.9;
+  margin-left: $spacing-sm;
+}
+
+.progressBar {
+  width: 100%;
+  height: 16rpx;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: $radius-round;
+  overflow: hidden;
+  margin-bottom: $spacing-md;
+}
+
+.progressFill {
+  height: 100%;
+  background: #fff;
+  border-radius: $radius-round;
+  transition: width $transition-base;
+}
+
+.progressStats {
+  display: flex;
+  justify-content: space-between;
+  font-size: $font-size-sm;
+  opacity: 0.9;
+}
+
+.categorySection {
+  margin: 0 $page-padding;
+}
+
+.sectionTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  margin-bottom: $spacing-md;
+}
+
+.categoryTabs {
+  display: flex;
+  gap: $spacing-sm;
+  margin-bottom: $spacing-md;
+  overflow-x: auto;
+  padding-bottom: $spacing-xs;
+}
+
+.categoryTab {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: $spacing-md $spacing-lg;
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-card;
+  transition: all $transition-base;
+
+  &:active {
+    transform: scale(0.95);
+  }
+}
+
+.categoryTabActive {
+  background: $color-primary;
+
+  .categoryIcon, .categoryName {
+    color: #fff;
+  }
+}
+
+.categoryIcon {
+  font-size: 40rpx;
+  margin-bottom: $spacing-xs;
+}
+
+.categoryName {
+  font-size: $font-size-xs;
+  color: $color-text-secondary;
+  white-space: nowrap;
+}
+
+.equipmentList {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-card;
+  overflow: hidden;
+  margin-bottom: $spacing-lg;
+}
+
+.categoryHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: $spacing-md $spacing-lg;
+  background: $color-bg-hover;
+  border-bottom: 1rpx solid $color-divider;
+}
+
+.categoryTitle {
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+}
+
+.categoryCount {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.tipsCard {
+  margin: 0 $page-padding $spacing-lg;
+  padding: $spacing-lg;
+  background: linear-gradient(135deg, #FFF3E0 0%, #FFE0B2 100%);
+  border-radius: $radius-lg;
+}
+
+.tipsTitle {
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-secondary-dark;
+  margin-bottom: $spacing-sm;
+}
+
+.tipsContent {
+  font-size: $font-size-sm;
+  color: $color-secondary-dark;
+  line-height: $line-height-normal;
+  opacity: 0.85;
+}

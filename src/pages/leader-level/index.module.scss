@@ -1,0 +1,228 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  background: $color-bg-gradient;
+  padding-bottom: 80rpx;
+}
+
+.header {
+  background: linear-gradient(135deg, $color-primary-light 0%, $color-primary 100%);
+  padding: $spacing-xl $spacing-lg 120rpx;
+  color: #fff;
+  text-align: center;
+}
+
+.levelIcon {
+  font-size: 100rpx;
+  margin-bottom: $spacing-md;
+}
+
+.levelName {
+  font-size: $font-size-xxl;
+  font-weight: $font-weight-bold;
+  margin-bottom: $spacing-xs;
+}
+
+.levelDesc {
+  font-size: $font-size-sm;
+  opacity: 0.9;
+}
+
+.progressCard {
+  margin: -60rpx $spacing-lg $spacing-lg;
+  background: $color-bg-card;
+  border-radius: $radius-xl;
+  box-shadow: $shadow-float;
+  padding: $spacing-lg;
+}
+
+.progressRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: $spacing-sm;
+}
+
+.progressLabel {
+  font-size: $font-size-md;
+  color: $color-text-primary;
+  font-weight: $font-weight-medium;
+}
+
+.progressPercent {
+  font-size: $font-size-md;
+  color: $color-primary;
+  font-weight: $font-weight-semibold;
+}
+
+.progressBar {
+  width: 100%;
+  height: 20rpx;
+  background: $color-bg-hover;
+  border-radius: $radius-round;
+  overflow: hidden;
+  margin-bottom: $spacing-sm;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, $color-primary-light, $color-primary);
+  border-radius: $radius-round;
+  transition: width $transition-base;
+}
+
+.progressTip {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+  text-align: center;
+}
+
+.levelsSection {
+  margin: 0 $spacing-lg $spacing-lg;
+}
+
+.sectionTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  margin-bottom: $spacing-md;
+}
+
+.levelsList {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+}
+
+.levelItem {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-card;
+  padding: $spacing-lg;
+  position: relative;
+  overflow: hidden;
+}
+
+.levelActive {
+  border: 2rpx solid $color-primary;
+  
+  &::before {
+    content: '当前等级';
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: $color-primary;
+    color: #fff;
+    font-size: $font-size-xs;
+    padding: 4rpx 16rpx;
+    border-radius: 0 $radius-lg 0 $radius-md;
+  }
+}
+
+.levelLocked {
+  opacity: 0.6;
+}
+
+.levelHeader {
+  display: flex;
+  align-items: center;
+  margin-bottom: $spacing-md;
+}
+
+.levelBadge {
+  width: 64rpx;
+  height: 64rpx;
+  border-radius: $radius-round;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32rpx;
+  margin-right: $spacing-md;
+}
+
+.bronze {
+  background: linear-gradient(135deg, #CD7F32 0%, #A0522D 100%);
+}
+
+.silver {
+  background: linear-gradient(135deg, #C0C0C0 0%, #A9A9A9 100%);
+}
+
+.gold {
+  background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+}
+
+.platinum {
+  background: linear-gradient(135deg, #E5E4E2 0%, #BCC6CC 100%);
+}
+
+.diamond {
+  background: linear-gradient(135deg, #B9F2FF 0%, #00CED1 100%);
+}
+
+.levelInfo {
+  flex: 1;
+}
+
+.levelTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  margin-bottom: 4rpx;
+}
+
+.levelRequirement {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.benefitsTitle {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  font-weight: $font-weight-medium;
+  margin-bottom: $spacing-sm;
+}
+
+.benefitsList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-sm;
+}
+
+.benefitTag {
+  padding: 6rpx 16rpx;
+  background: $color-primary-bg;
+  color: $color-primary;
+  font-size: $font-size-xs;
+  border-radius: $radius-button;
+}
+
+.tipsSection {
+  margin: 0 $spacing-lg $spacing-lg;
+  padding: $spacing-lg;
+  background: linear-gradient(135deg, #E8F5E9 0%, #C8E6C9 100%);
+  border-radius: $radius-lg;
+}
+
+.tipsTitle {
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-primary-dark;
+  margin-bottom: $spacing-sm;
+}
+
+.tipsContent {
+  font-size: $font-size-sm;
+  color: $color-primary-dark;
+  line-height: $line-height-normal;
+  opacity: 0.9;
+}
+
+.discountHighlight {
+  font-size: $font-size-xxl;
+  font-weight: $font-weight-bold;
+  color: $color-secondary;
+  text-align: center;
+  padding: $spacing-md 0;
+}
